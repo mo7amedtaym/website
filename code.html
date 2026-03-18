@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>TechServe Pro | Professional Technical Solutions</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1152d4",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .service-card:hover .service-overlay {
+            background-color: rgba(17, 82, 212, 0.4);
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display">
+    <!-- Minimal Header -->
+    <header
+        class="sticky top-0 z-50 w-full border-b border-slate-200 dark:border-slate-800 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md">
+        <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <div class="text-primary">
+                    <span class="material-symbols-outlined text-3xl font-bold">shield_with_heart</span>
+                </div>
+                <h1 class="text-xl font-bold tracking-tight text-slate-900 dark:text-white">TechServe <span
+                        class="text-primary">Pro</span></h1>
+            </div>
+            <div class="flex items-center gap-4">
+                <button
+                    class="flex items-center gap-2 px-4 py-2 rounded-lg bg-slate-100 dark:bg-slate-800 text-sm font-bold border border-slate-200 dark:border-slate-700 hover:bg-primary/10 transition-colors">
+                    <span class="material-symbols-outlined text-lg">language</span>
+                    <span>AR | EN</span>
+                </button>
+            </div>
+        </div>
+    </header>
+    <main>
+        <!-- Hero / Intro -->
+        <section class="py-12 px-6 max-w-7xl mx-auto text-center">
+            <h2 class="text-4xl md:text-6xl font-black mb-4 tracking-tight leading-tight">
+                Expert Technical Solutions for <br class="hidden md:block" /> <span class="text-primary">Modern
+                    Living</span>
+            </h2>
+            <p class="text-slate-600 dark:text-slate-400 text-lg max-w-2xl mx-auto">
+                Certified professionals providing 24/7 security, electrical, and communication infrastructure.
+            </p>
+        </section>
+        <!-- Service Showcase: Large 2-column grid -->
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-4 p-4 max-w-[1400px] mx-auto">
+            <!-- Service 1: CCTV -->
+            <div
+                class="relative group overflow-hidden rounded-xl aspect-[16/10] md:aspect-square lg:aspect-[16/10] bg-slate-900 service-card">
+                <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
+                    data-alt="High-tech security camera surveillance system"
+                    style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAWyKDWc0eL0YWgttIO4etJxT7pklU1Hb0QsLCfoagMHhiaaeERF3BE74tRU_2o5KooLjpBK3SY-GphoW9C1_MRwCwQK-2FP4KYtXLk-U6pTghE7BsfpHuN7Fe-agK3DRzbcvaaC6hxkp9M1icI-CZ8-aAq45-Ac3miV_OJ7AboSSPJzUDPesWW98nWdYr3Og_c2nOfkULEM1eKbt-jo4Qlp3RI7-PL4lpKj32bKRD4yH9g8cbzVZz6Oh-LraZDUcpuPkf3O527Dw');">
+                </div>
+                <div
+                    class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent service-overlay transition-colors duration-300">
+                </div>
+                <div class="absolute bottom-0 left-0 p-8 w-full flex flex-col items-start gap-4">
+                    <div class="space-y-1">
+                        <span
+                            class="inline-block px-3 py-1 bg-primary text-xs font-bold rounded uppercase tracking-widest text-white">Security</span>
+                        <h3 class="text-3xl font-black text-white">CCTV Installation</h3>
+                        <p class="text-xl font-bold text-slate-300">تركيب كاميرات المراقبة</p>
+                    </div>
+                    <p class="text-slate-300 max-w-md">24/7 high-definition monitoring and cloud recording for your home
+                        or business.</p>
+                </div>
+            </div>
+            <!-- Service 2: Intercom -->
+            <div
+                class="relative group overflow-hidden rounded-xl aspect-[16/10] md:aspect-square lg:aspect-[16/10] bg-slate-900 service-card">
+                <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
+                    data-alt="Modern video intercom system wall mounted"
+                    style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA3VYy5C5A6GMIhR9T18nUI0TIQjHjnVLf0DkxsQYycO1TUv8hhUrM00qP37cRM0zT0tgfLXh0ZQbkZoSRow3F_80nXEm-Cn2hk4nvbseAHnkLLYea--Qb5R63oISVJe6I5b8RNzzPi1Qnu8OdD87_alzGCkhwlL9Xw5-AYrNfY_ID9jKjE-rfBVyMvIvKLFMdUgGx68_xloeBdfyW_uJEP2sJK2oXBc2ThABXpD3j4MmtYnKbxfq-IDBdG1EUmcx0BThQ5WBd09w');">
+                </div>
+                <div
+                    class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent service-overlay transition-colors duration-300">
+                </div>
+                <div class="absolute bottom-0 left-0 p-8 w-full flex flex-col items-start gap-4">
+                    <div class="space-y-1">
+                        <span
+                            class="inline-block px-3 py-1 bg-primary text-xs font-bold rounded uppercase tracking-widest text-white">Access</span>
+                        <h3 class="text-3xl font-black text-white">Intercom Systems</h3>
+                        <p class="text-xl font-bold text-slate-300">أنظمة الانتركم</p>
+                    </div>
+                    <p class="text-slate-300 max-w-md">Smart video and audio access control for secure building entries.
+                    </p>
+
+                </div>
+            </div>
+            <!-- Service 3: PABX -->
+            <div
+                class="relative group overflow-hidden rounded-xl aspect-[16/10] md:aspect-square lg:aspect-[16/10] bg-slate-900 service-card">
+                <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
+                    data-alt="Telecommunication server room with cables"
+                    style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDS0tNfTOqwQlPizgiZQrm8DqmuOlHHreLMGabwH6AQAtp1NweJwA2Klmi75pT8P58wQHI6FdWc3CoKxrF6z7rQT8Utxrn9ENNYEQgF9KNI37Lqrh8fsROHV9ZeX2adr4awkXChB261J4lXKmmY8_UeiJ2o-_MqMXEplBj-kFZhfhvfwtO-GlVc_B6M4Vej9sky2B8RrtCQuJhVOsav8szdd4JBw4LAQmLi5bkQX4ppPKvDWx63hApjyPueU_vckzOs3OpeUF0ZaQ');">
+                </div>
+                <div
+                    class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent service-overlay transition-colors duration-300">
+                </div>
+                <div class="absolute bottom-0 left-0 p-8 w-full flex flex-col items-start gap-4">
+                    <div class="space-y-1">
+                        <span
+                            class="inline-block px-3 py-1 bg-primary text-xs font-bold rounded uppercase tracking-widest text-white">Networking</span>
+                        <h3 class="text-3xl font-black text-white">PABX Systems</h3>
+                        <p class="text-xl font-bold text-slate-300">بدالة الهاتف</p>
+                    </div>
+                    <p class="text-slate-300 max-w-md">Advanced office telephony and internal communication networks.
+                    </p>
+
+                </div>
+            </div>
+            <!-- Service 4: Electrical -->
+            <div
+                class="relative group overflow-hidden rounded-xl aspect-[16/10] md:aspect-square lg:aspect-[16/10] bg-slate-900 service-card">
+                <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
+                    data-alt="Electrician working on electrical panel"
+                    style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAELuggF5-rG40DpOB2o1-pgK7TqoIuP61XAPMg9ctQyqvFAbDHr5lV0Mm0con6ofD6HgbLFpfYg-AAgBjlX1SgYDkrap2ZgrTPaHY-nIsroJlsDLU_d-qv2FZBQY_r-6OXPbvNx2MxnYi8H0d-kvfFS4F1bwTMhihDaZuqJZmFq2DtsMHZaZHRcszkZtaoX2TvPec-q8-MU4FztWYkiZfXaoawyE4uEkmHLcozrkRkdRuLTyzJQyFYPPhe3anJEwn3-MAOsbO8Uw');">
+                </div>
+                <div
+                    class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent service-overlay transition-colors duration-300">
+                </div>
+                <div class="absolute bottom-0 left-0 p-8 w-full flex flex-col items-start gap-4">
+                    <div class="space-y-1">
+                        <span
+                            class="inline-block px-3 py-1 bg-primary text-xs font-bold rounded uppercase tracking-widest text-white">Power</span>
+                        <h3 class="text-3xl font-black text-white">Electrical Wiring</h3>
+                        <p class="text-xl font-bold text-slate-300">تمديدات كهربائية</p>
+                    </div>
+                    <p class="text-slate-300 max-w-md">Safe, certified electrical installations for residential and
+                        commercial projects.</p>
+
+                </div>
+            </div>
+            <!-- Service 5: Smart Home -->
+            <div
+                class="relative group overflow-hidden rounded-xl aspect-[16/10] md:aspect-square lg:aspect-[16/10] bg-slate-900 service-card">
+                <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
+                    data-alt="Smart home digital lock on door"
+                    style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD3Ck3noK_UWx37wqyarvD3Vo5ns5nD3i2pytQfD0kyujurltnSRP-dxu1N-OD467HklbzdWn-PavPfyk6IV7dEvcJbZxt7nIrp_LVXSgfCsqmjS9XV88ZIdVQpD5YIWgxyNi21sQdo6GcPt2L-XPWWRVHkYZCldk_LNlpvltwayWyZ2AwbKGTGf73Hb0sJWNBO6pDRkDNH-4yUvwj7xYXs2SogYBEQpfjopmUpT1CJFrIBb36M5qakZ46yzF535pdSB86Rbw8JcQ');">
+                </div>
+                <div
+                    class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent service-overlay transition-colors duration-300">
+                </div>
+                <div class="absolute bottom-0 left-0 p-8 w-full flex flex-col items-start gap-4">
+                    <div class="space-y-1">
+                        <span
+                            class="inline-block px-3 py-1 bg-primary text-xs font-bold rounded uppercase tracking-widest text-white">Automation</span>
+                        <h3 class="text-3xl font-black text-white">Smart Locks &amp; Home</h3>
+                        <p class="text-xl font-bold text-slate-300">الأقفال الذكية</p>
+                    </div>
+                    <p class="text-slate-300 max-w-md">Keyless entry and full home automation controlled from your
+                        smartphone.</p>
+
+                </div>
+            </div>
+            <!-- Service 6: Emergency Repairs -->
+            <div
+                class="relative group overflow-hidden rounded-xl aspect-[16/10] md:aspect-square lg:aspect-[16/10] bg-slate-900 service-card">
+                <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
+                    data-alt="Technical support person with tools"
+                    style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAoIT0moHCYV2BldBZaD_PmE0duPrSKK_qlliilafvFsjsHKFI7ftUtXC0o06cm1kQVsJ3laL-pENizkHNN2LDptRgLHs4DkcYyCEXezEq3okqoWpgMV2r63d7XjAw00KelrYa2QqVWpB1FxL-jcaBDS38P2jPv-GAVXPmQGvphxeYOAHIuRU-YgJseqDlFB8r2ST6NgAj5PuHHZTXsej2vr_r_Qt55X2wTbL2P49MkzYuMQB2P5Ke5USbvD75jzdujlRvQTI7jwA');">
+                </div>
+                <div
+                    class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent service-overlay transition-colors duration-300">
+                </div>
+                <div class="absolute bottom-0 left-0 p-8 w-full flex flex-col items-start gap-4">
+                    <div class="space-y-1">
+                        <span
+                            class="inline-block px-3 py-1 bg-orange-600 text-xs font-bold rounded uppercase tracking-widest text-white">Emergency</span>
+                        <h3 class="text-3xl font-black text-white">24/7 Repairs</h3>
+                        <p class="text-xl font-bold text-slate-300">صيانة طوارئ ٢٤ ساعة</p>
+                    </div>
+                    <p class="text-slate-300 max-w-md">On-call technical support for all your urgent electrical and
+                        security issues.</p>
+                </div>
+            </div>
+        </section>
+        <!-- Why Us Section -->
+        <section class="py-24 px-6 max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-black mb-4 tracking-tight">Why Choose TechServe Pro?</h2>
+                <div class="h-1.5 w-24 bg-primary mx-auto rounded-full"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                <div class="flex flex-col items-center text-center space-y-4">
+                    <div class="size-16 rounded-2xl bg-primary/10 flex items-center justify-center text-primary">
+                        <span class="material-symbols-outlined text-4xl font-bold">verified</span>
+                    </div>
+                    <h4 class="text-xl font-bold">Certified Professional</h4>
+                    <p class="text-slate-600 dark:text-slate-400">Our technicians are highly trained and fully certified
+                        for all installation types.</p>
+                </div>
+                <div class="flex flex-col items-center text-center space-y-4">
+                    <div class="size-16 rounded-2xl bg-primary/10 flex items-center justify-center text-primary">
+                        <span class="material-symbols-outlined text-4xl font-bold">bolt</span>
+                    </div>
+                    <h4 class="text-xl font-bold">Fast &amp; Efficient</h4>
+                    <p class="text-slate-600 dark:text-slate-400">We value your time. Quick turnarounds for both
+                        installations and repairs.</p>
+                </div>
+                <div class="flex flex-col items-center text-center space-y-4">
+                    <div class="size-16 rounded-2xl bg-primary/10 flex items-center justify-center text-primary">
+                        <span class="material-symbols-outlined text-4xl font-bold">support_agent</span>
+                    </div>
+                    <h4 class="text-xl font-bold">Trusted Support</h4>
+                    <p class="text-slate-600 dark:text-slate-400">Round-the-clock technical support for any system we
+                        install.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Space for floating footer -->
+    <div class="h-20"></div>
+    <!-- Floating Footer -->
+    <footer class="fixed bottom-0 left-0 right-0 z-50 p-4">
+        <div
+            class="max-w-4xl mx-auto bg-slate-900/90 dark:bg-slate-800/90 backdrop-blur-md border border-slate-700/50 rounded-full px-6 py-3 flex items-center justify-between shadow-2xl">
+            <div class="flex items-center gap-3">
+                <div class="flex size-3 bg-green-500 rounded-full animate-pulse"></div>
+                <span class="text-white text-sm font-bold hidden sm:inline">24/7 Available:</span>
+                <a class="text-primary font-black hover:underline" href="tel:+96550720240">+965 20720240</a>
+            </div>
+            <div class="flex gap-2">
+
+                <a href="https://wa.me/96550720240" target="_blank"
+                    class="flex-1 sm:flex-none flex items-center justify-center gap-2 px-6 py-3 bg-green-600 text-white rounded-lg font-bold hover:brightness-110 transition-all">
+                    <span class="material-symbols-outlined">chat</span>
+
+                    <span class="lang-en">WhatsApp</span>
+                </a>
+                <a href="tel:+96550720240"
+                    class="bg-primary text-white flex items-center justify-center gap-2 px-5 py-2 rounded-full text-sm font-bold hover:brightness-110 transition-all shadow-md active:scale-95">
+                    <span class="material-symbols-outlined text-lg">call</span>
+                    <span class="lang-en">Call</span>
+                </a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
